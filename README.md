@@ -7,12 +7,13 @@ Currently, I’m focusing on Cardano blockchain development and AI-driven applic
 Smart contract development on Cardano (Plutus / Marlowe)
 AI-powered tools for web platforms (NLP, Computer Vision, Recommendation Systems)
 Scalable full-stack applications with modern frameworks
+
 🌱 What I'm exploring
 Deep learning integration with real-world web apps
 Cross-chain interoperability & decentralized identity
 Optimizing large-scale AI workloads with cloud-native infrastructure
-🛠️ Tech Stack
 
+🛠️ Tech Stack
 Frontend: React, Next.js, TypeScript, TailwindCSS
 Backend: Node.js, Django, FastAPI, GraphQL
 Blockchain: Cardano (Plutus, Marlowe), Solidity (Ethereum), Web3.js, Ethers.js
@@ -24,13 +25,16 @@ DevOps & Cloud: Docker, Kubernetes, AWS, GCP, CI/CD pipelines
 AI-powered dApps
 Cardano-based DeFi protocols
 Innovative Web3 + AI integrations
+
 💬 Ask me about
 Designing scalable web architectures
 Blockchain protocols & smart contracts
 Deploying AI services in production
+
 📫 How to reach me
 GitHub: optimizm0
 Discord: froststack9
+
 ⚡ Fun fact
 
 I believe the future of the web is a blend of AI intelligence + blockchain trust — and I’m building at that intersection 🚀
