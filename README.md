@@ -14,8 +14,8 @@ Cross-chain interoperability & decentralized identity
 Optimizing large-scale AI workloads with cloud-native infrastructure
 
 🛠️ Tech Stack
-Frontend: React, Next.js, TypeScript, TailwindCSS
-Backend: Node.js, Django, FastAPI, GraphQL
+Frontend: Angular, React, Next.js, TypeScript, TailwindCSS
+Backend: Node.js, Nuxt, Nest, Django, FastAPI, GraphQL
 Blockchain: Cardano (Plutus, Marlowe), Solidity (Ethereum), Web3.js, Ethers.js
 AI/ML: Python, PyTorch, TensorFlow, OpenAI API
 Databases: PostgreSQL, MongoDB, Redis
